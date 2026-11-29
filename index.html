@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="محمد نور - خدمات وأعمال وحلول احترافية">
+<title>محمد نور | الموقع الرسمي</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f7f8fc;
+  color: #172033;
+  line-height: 1.8;
+}
+
+header {
+  background: white;
+  padding: 17px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 15px #0000000a;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1746a2;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 14px;
+}
+
+nav a:hover { color: #1761b5; }
+
+.hero {
+  padding: 100px 8%;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg,#102c59,#1761b5);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  color: #dbeafe;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #f5b942;
+  color: #172033;
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover { background: #ffd16b; }
+
+section { padding: 70px 8%; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-title h2 {
+  font-size: 29px;
+  color: #1746a2;
+  margin-bottom: 8px;
+}
+
+.section-title p { color: #64748b; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #00000008;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #1746a2;
+  margin-bottom: 12px;
+}
+
+.card p { color: #64748b; }
+
+.about {
+  background: white;
+  text-align: center;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  color: #64748b;
+  font-size: 17px;
+}
+
+.contact { text-align: center; }
+
+footer {
+  background: #102c59;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav { gap: 13px; }
+
+  nav a { font-size: 12px; }
+
+  .hero { padding: 70px 6%; }
+
+  .hero h1 { font-size: 29px; }
+
+  section { padding: 50px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">محمد نور</div>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <h1>مرحباً بك في موقع محمد نور</h1>
+  <p>نقدم خدمات وأعمالاً احترافية برؤية عصرية وطموح مستمر.</p>
+  <a href="#contact" class="btn">تواصل معي</a>
+</section>
+
+<section id="services">
+  <div class="section-title">
+    <h2>خدماتنا</h2>
+    <p>اكتشف الخدمات التي نقدمها</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>الخدمة الأولى</h3>
+      <p>سيتم إضافة تفاصيل الخدمة هنا لاحقاً.</p>
+    </div>
+
+    <div class="card">
+      <h3>الخدمة الثانية</h3>
+      <p>سيتم إضافة تفاصيل الخدمة هنا لاحقاً.</p>
+    </div>
+
+    <div class="card">
+      <h3>الخدمة الثالثة</h3>
+      <p>سيتم إضافة تفاصيل الخدمة هنا لاحقاً.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-title">
+    <h2>من نحن</h2>
+  </div>
+
+  <p>
+    محمد نور، مساحة رقمية لعرض الخدمات والأعمال والمشاريع،
+    والتواصل مع المهتمين والعملاء.
+    نسعى إلى تقديم تجربة احترافية ومتميزة.
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <h2>تواصل معنا</h2>
+    <p>يسعدنا استقبال استفساراتك وطلباتك.</p>
+  </div>
+
+  <a href="mailto:info@example.com" class="btn">
+    راسلنا الآن
+  </a>
+</section>
+
+</main>
+
+<footer>
+  جميع الحقوق محفوظة © 2026 محمد نور
+</footer>
+
+</body>
+</html>
