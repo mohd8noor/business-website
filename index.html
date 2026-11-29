@@ -1,239 +1,87 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="محمد نور - خدمات وأعمال وحلول احترافية">
-<title>محمد نور | الموقع الرسمي</title>
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: Tahoma, Arial, sans-serif;
-  background: #f7f8fc;
-  color: #172033;
-  line-height: 1.8;
-}
-
-header {
-  background: white;
-  padding: 17px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: 0 2px 15px #0000000a;
-}
-
-.logo {
-  font-size: 25px;
-  font-weight: bold;
-  color: #1746a2;
-}
-
-nav {
-  display: flex;
-  gap: 22px;
-}
-
-nav a {
-  text-decoration: none;
-  color: #334155;
-  font-size: 14px;
-}
-
-nav a:hover { color: #1761b5; }
-
-.hero {
-  padding: 100px 8%;
-  text-align: center;
-  color: white;
-  background: linear-gradient(135deg,#102c59,#1761b5);
-}
-
-.hero h1 {
-  font-size: 42px;
-  margin-bottom: 18px;
-}
-
-.hero p {
-  color: #dbeafe;
-  font-size: 18px;
-  margin-bottom: 30px;
-}
-
-.btn {
-  display: inline-block;
-  background: #f5b942;
-  color: #172033;
-  padding: 12px 30px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.btn:hover { background: #ffd16b; }
-
-section { padding: 70px 8%; }
-
-.section-title {
-  text-align: center;
-  margin-bottom: 38px;
-}
-
-.section-title h2 {
-  font-size: 29px;
-  color: #1746a2;
-  margin-bottom: 8px;
-}
-
-.section-title p { color: #64748b; }
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
-}
-
-.card {
-  background: white;
-  padding: 30px;
-  border-radius: 14px;
-  box-shadow: 0 5px 20px #00000008;
-  transition: .3s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-}
-
-.card h3 {
-  color: #1746a2;
-  margin-bottom: 12px;
-}
-
-.card p { color: #64748b; }
-
-.about {
-  background: white;
-  text-align: center;
-}
-
-.about p {
-  max-width: 750px;
-  margin: auto;
-  color: #64748b;
-  font-size: 17px;
-}
-
-.contact { text-align: center; }
-
-footer {
-  background: #102c59;
-  color: white;
-  text-align: center;
-  padding: 25px;
-}
-
-@media(max-width:600px) {
-  header {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  nav { gap: 13px; }
-
-  nav a { font-size: 12px; }
-
-  .hero { padding: 70px 6%; }
-
-  .hero h1 { font-size: 29px; }
-
-  section { padding: 50px 6%; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081321">
+  <meta name="description" content="الموقع الشخصي لمحمد نور إبراهيم — رؤية تتجاوز المألوف، وعمل يصنع الفرق.">
+  <title>محمد نور إبراهيم | الموقع الشخصي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#07111e;--panel:#0d1b2b;--panel2:#102237;--gold:#d8b56a;--gold2:#f0d99c;--text:#f4f0e7;--muted:#aab5c2;--line:rgba(216,181,106,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#142b42 0,transparent 38%),var(--bg);color:var(--text);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.85}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}.topbar{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.07)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;color:var(--gold2);font-size:1.12rem;letter-spacing:.2px}.navlinks{display:flex;gap:25px;flex-wrap:wrap;color:#d5dce4;font-size:.92rem}.navlinks a:hover{color:var(--gold2)}
+    .hero{min-height:620px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px;padding:72px 0 85px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:1px}.hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.25;margin:14px 0 12px;font-weight:900}.hero h1 span{color:var(--gold2)}.tagline{font-size:clamp(1.1rem,2.2vw,1.45rem);color:#d9e0e7;margin:0 0 28px}.intro{color:var(--muted);max-width:620px;margin-bottom:32px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{border:1px solid var(--gold);border-radius:8px;padding:11px 23px;font:700  .95rem 'Cairo',sans-serif;cursor:pointer;transition:.2s}.btn.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#101a26}.btn.secondary{color:var(--gold2);background:transparent}.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+    .photo-wrap{position:relative;max-width:420px;margin:auto}.photo-wrap:before{content:"";position:absolute;inset:22px -18px -18px 18px;border:1px solid var(--gold);border-radius:18px;opacity:.7}.photo{position:relative;width:100%;height:500px;object-fit:cover;object-position:center 28%;border-radius:16px;border:1px solid rgba(255,255,255,.12);box-shadow:0 28px 70px rgba(0,0,0,.45);display:block;background:#172638}.photo-note{position:absolute;bottom:18px;right:-16px;background:rgba(7,17,30,.92);border:1px solid var(--line);border-radius:9px;padding:9px 16px;color:var(--gold2);font-size:.85rem}
+    section{padding:72px 0}.section-head{margin-bottom:30px}.section-head small{color:var(--gold);font-weight:700}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:5px 0 8px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(16,34,55,.94),rgba(10,24,39,.94));border:1px solid var(--line);border-radius:13px;padding:25px;min-height:190px}.card .num{color:var(--gold);font-size:.9rem}.card h3{margin:9px 0;color:var(--gold2);font-size:1.18rem}.card p{margin:0;color:var(--muted);font-size:.95rem}.about-box{background:linear-gradient(120deg,rgba(16,34,55,.9),rgba(9,23,38,.9));border-right:3px solid var(--gold);padding:28px 30px;border-radius:10px;color:#d9e0e7;font-size:1.08rem}.contact{background:linear-gradient(135deg,#10243a,#0a1726);border:1px solid var(--line);border-radius:16px;padding:35px;text-align:center}.contact h2{margin:0 0 10px;color:var(--gold2);font-size:2rem}.contact p{color:var(--muted);margin:0 0 22px}.footer{border-top:1px solid rgba(255,255,255,.08);padding:22px 0;color:#8e9baa;text-align:center;font-size:.85rem}.copy-status{display:inline-block;color:var(--gold2);font-size:.85rem;margin-right:8px;min-width:70px}
+    @media(max-width:780px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:14px}.hero{grid-template-columns:1fr;gap:42px;padding:55px 0}.hero-copy{order:1}.photo-wrap{order:2;width:min(82%,370px)}.photo{height:430px}.cards{grid-template-columns:1fr}.photo-note{right:-10px}section{padding:55px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">محمد نور</div>
-
-  <nav>
-    <a href="#home">الرئيسية</a>
-    <a href="#services">خدماتنا</a>
-    <a href="#about">من نحن</a>
-    <a href="#contact">تواصل معنا</a>
-  </nav>
-</header>
-
-<main>
-
-<section class="hero" id="home">
-  <h1>مرحباً بك في موقع محمد نور</h1>
-  <p>نقدم خدمات وأعمالاً احترافية برؤية عصرية وطموح مستمر.</p>
-  <a href="#contact" class="btn">تواصل معي</a>
-</section>
-
-<section id="services">
-  <div class="section-title">
-    <h2>خدماتنا</h2>
-    <p>اكتشف الخدمات التي نقدمها</p>
-  </div>
-
-  <div class="cards">
-    <div class="card">
-      <h3>الخدمة الأولى</h3>
-      <p>سيتم إضافة تفاصيل الخدمة هنا لاحقاً.</p>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home">محمد نور إبراهيم</a>
+      <nav class="navlinks" aria-label="التنقل الرئيسي">
+        <a href="#home">الرئيسية</a><a href="#about">نبذة عني</a><a href="#work">مجالات العمل</a><a href="#contact">تواصل معي</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="card">
-      <h3>الخدمة الثانية</h3>
-      <p>سيتم إضافة تفاصيل الخدمة هنا لاحقاً.</p>
-    </div>
+  <main>
+    <section class="container hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">الموقع الشخصي</div>
+        <h1><span id="personName">محمد نور إبراهيم</span></h1>
+        <p class="tagline">رؤية تتجاوز المألوف، وعمل يصنع الفرق.</p>
+        <p class="intro">أؤمن بأن النجاح يبدأ بفكرة واضحة، ويتحقق بالعمل الجاد والتطوير المستمر. أحرص على تحويل الأفكار إلى خطوات عملية تصنع قيمة حقيقية وأثراً ملموساً.</p>
+        <div class="actions">
+          <button class="btn primary" type="button" id="copyName">نسخ الاسم</button>
+          <a class="btn secondary" href="#about">اكتشف المزيد</a>
+          <span class="copy-status" id="copyStatus" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <img class="photo" src="profile.jpg" alt="الصورة الشخصية لمحمد نور إبراهيم" onerror="this.style.objectFit='contain';this.alt='ضع الصورة باسم profile.jpg بجوار ملف الموقع';">
+        <div class="photo-note">حضور • طموح • إنجاز</div>
+      </div>
+    </section>
 
-    <div class="card">
-      <h3>الخدمة الثالثة</h3>
-      <p>سيتم إضافة تفاصيل الخدمة هنا لاحقاً.</p>
-    </div>
-  </div>
-</section>
+    <section class="container" id="about">
+      <div class="section-head"><small>من أنا</small><h2>نبذة عني</h2><p>قناعة راسخة بأن التطور رحلة مستمرة.</p></div>
+      <div class="about-box">أؤمن بأن النجاح لا يأتي مصادفة؛ بل تصنعه الرؤية الواضحة، والانضباط، والتعلم من التجارب، والقدرة على تحويل التحديات إلى فرص للنمو والإنجاز.</div>
+    </section>
 
-<section class="about" id="about">
-  <div class="section-title">
-    <h2>من نحن</h2>
-  </div>
+    <section class="container" id="work">
+      <div class="section-head"><small>ما أركز عليه</small><h2>مجالات العمل</h2><p>حلول وأعمال تصنع قيمة حقيقية.</p></div>
+      <div class="cards">
+        <article class="card"><div class="num">01 / التخطيط</div><h3>التخطيط والتنظيم</h3><p>ترتيب الأولويات، وتحديد الأهداف، وتحويل الخطط إلى خطوات قابلة للتنفيذ.</p></article>
+        <article class="card"><div class="num">02 / الإدارة</div><h3>الإدارة والإشراف</h3><p>تنسيق الأعمال، ومتابعة الأداء، وتوزيع المسؤوليات بما يدعم جودة النتائج.</p></article>
+        <article class="card"><div class="num">03 / التطوير</div><h3>التطوير والتحسين</h3><p>مراجعة التجارب، واكتشاف فرص التحسين، والعمل على رفع الكفاءة باستمرار.</p></article>
+      </div>
+    </section>
 
-  <p>
-    محمد نور، مساحة رقمية لعرض الخدمات والأعمال والمشاريع،
-    والتواصل مع المهتمين والعملاء.
-    نسعى إلى تقديم تجربة احترافية ومتميزة.
-  </p>
-</section>
-
-<section class="contact" id="contact">
-  <div class="section-title">
-    <h2>تواصل معنا</h2>
-    <p>يسعدنا استقبال استفساراتك وطلباتك.</p>
-  </div>
-
-  <a href="mailto:info@example.com" class="btn">
-    راسلنا الآن
-  </a>
-</section>
-
-</main>
-
-<footer>
-  جميع الحقوق محفوظة © 2026 محمد نور
-</footer>
-
+    <section class="container" id="contact">
+      <div class="contact"><h2>لنبنِ معاً شيئاً يستحق أن يُنجز</h2><p>يسعدني التواصل وتبادل الأفكار والفرص.</p><a class="btn primary" href="mailto:">تواصل معي</a></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container">© <span id="year"></span> محمد نور إبراهيم — جميع الحقوق محفوظة</div></footer>
+  <script>
+    const name = 'محمد نور إبراهيم';
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('copyName').addEventListener('click', async () => {
+      const status = document.getElementById('copyStatus');
+      try {
+        await navigator.clipboard.writeText(name);
+        status.textContent = 'تم النسخ';
+      } catch (e) {
+        const area = document.createElement('textarea'); area.value = name; document.body.appendChild(area); area.select();
+        const copied = document.execCommand('copy'); area.remove(); status.textContent = copied ? 'تم النسخ' : 'حدد الاسم وانسخه';
+      }
+      setTimeout(() => status.textContent = '', 2200);
+    });
+  </script>
 </body>
 </html>
